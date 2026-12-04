@@ -12,7 +12,8 @@
         "enter-value": "Entrez une valeur.",
         "visible": "Visible",
         "import": "Importer",
-        "export": "Exporter"
+        "export": "Exporter",
+        "enable": "Activer"
     },
     "background": {
         "header": "Arrière-plan",
@@ -35,6 +36,7 @@
                 "select-preset": "Sélectionner un préréglage",
                 "default": "Par défaut",
                 "warm": "Chaud",
+                "sunset": "Coucher de soleil",
                 "night": "Nuit",
                 "off": "Lumières éteintes",
                 "bright": "Clair",
@@ -45,14 +47,24 @@
         "filters": {
             "header": "Filtres",
             "flashback": "Flashback",
+            "monochrome": "Monochrome",
+            "monochrome-settings": {
+                "contrast": "Contraste"
+            },
             "sick": "Malade",
+            "vignette": "Vignette",
             "drooping-lines": "Lignes tombantes",
             "pov": "POV/FOV",
             "pov-settings": {
                 "zoom": "Zoom",
                 "povx": "Position X",
                 "povy": "Position Y"
-            }
+            },
+            "background-blur": "Flou d’arrière-plan",
+            "background-blur-settings": {
+                "bluriness": "Intensité du flou"
+            },
+            "sekai-transition": "Transition SEKAI"
         }
     },
     "text": {
@@ -63,6 +75,12 @@
         },
         "dialogue": {
             "header": "Dialogue",
+            "box-type": {
+                "header": "Type de boîte",
+                "default": "Par défaut",
+                "classic": "Classique",
+                "mysekai": "MYSEKAI"
+            },
             "font-size": "Taille de police",
             "enter-font-size": "Entrez une taille de police.",
             "add-symbol": "Ajouter un symbole"
@@ -74,7 +92,21 @@
                 "middle": "Milieu",
                 "top-left": "En haut à gauche"
             },
+            "box-type": {
+                "header": "Type de boîte",
+                "default": "Par défaut",
+                "classic": "Classique"
+            },
             "hide-everything": "Masquer modèles et dialogues"
+        },
+        "choices-text": {
+            "header": "Texte des choix",
+            "box-type": {
+                "header": "Type de boîte",
+                "default": "Par défaut",
+                "classic": "Classique"
+            },
+            "dialogue-box-visible": "Boîte de dialogue visible"
         },
         "y-offset": {
             "header": "Décalage Y",
@@ -94,6 +126,8 @@
                 "sekai-description": "Accédez aux modèles fournis par Sekai Viewer !",
                 "static": "SEKAI Stories",
                 "static-description": "Option de secours quand Sekai Viewer est hors ligne.",
+                "roleplay-sprites": "Sprites de roleplay",
+                "roleplay-sprites-description": "Choisissez parmi vos sprites de roleplay.",
                 "upload-image": "Uploader une image",
                 "upload-image-description": "Uploader une image de sprite personnalisée."
             },
@@ -101,7 +135,19 @@
         },
         "character": {
             "header": "Personnage",
-            "select-character": "Sélectionner un personnage"
+            "select-character": "Sélectionner un personnage",
+            "roleplay": {
+                "new": "Nouveau",
+                "new-description": "Nommez ce personnage.",
+                "delete-warn": "Ce personnage contient des sprites. Continuer les supprimera !",
+                "no-sprite-warn": "Ce personnage n’a aucun sprite. Commencez par en ajouter un nouveau."
+            }
+        },
+        "sprite": {
+            "header": "Sprite",
+            "select-sprite": "Sélectionner un sprite",
+            "add-sprite": "Ajouter un sprite",
+            "add-sprite-description": "Donnez un nom à ce sprite."
         },
         "costume": {
             "header": "Costume",
@@ -115,6 +161,7 @@
             "pose": "Pose",
             "select-pose": "Sélectionner une pose",
             "expression": "Expression",
+            "run-both": "Lancer les deux",
             "select-expression": "Sélectionner une expression"
         },
         "transform": {
@@ -123,6 +170,7 @@
             "y-position": "Position Y",
             "scale": "Échelle",
             "rotation": "Rotation",
+            "opacity": "Opacité",
             "blur": "Flou",
             "layering": "Ordre des calques"
         },
@@ -143,7 +191,13 @@
                 "select-parameter": "Sélectionner un paramètre",
                 "tooltip": "Vous pouvez utiliser les flèches du clavier pour sélectionner et ajuster les paramètres."
             },
+            "reapply-all": "Tout réappliquer",
             "idle": "Animation d’attente",
+            "texture": {
+                "header": "Texture",
+                "get": "Obtenir la texture",
+                "swap": "Remplacer la texture"
+            },
             "import-export": {
                 "header": "Importer/Exporter",
                 "description": "Vous pouvez sauvegarder vos ajustements et les charger sur un autre modèle."
@@ -180,7 +234,10 @@
         "ko-fi-details": "Les dons sont facultatifs ! Je publierai aussi les mises à jour du site là-bas.",
         "github-details": "Ce projet est totalement open-source ! Vous pouvez signaler des problèmes ou contribuer via une pull request !",
         "special-thanks-header": "Remerciements spéciaux",
-        "special-thanks-description": "Je tiens à remercier le propriétaire de Sekai Viewer de m’avoir permis d’accéder à leurs modèles via ce site !"
+        "special-thanks-contributors-header": "Contributeurs",
+        "special-thanks-contributors-description": "Merci aux personnes qui ont contribué à ce projet ! De nouvelles fonctionnalités et traductions ont été ajoutées grâce à elles !",
+        "special-thanks-description": "Je tiens à remercier le propriétaire de Sekai Viewer de m’avoir permis d’accéder à leurs modèles via ce site !",
+        "donate": "Faire un don"
     },
     "loadings": {
         "please-wait": "Veuillez patienter...",
@@ -226,6 +283,7 @@
     },
     "group": {
         "all": "Tout",
+        "colors": "Couleurs",
         "bookmarks": "Favoris",
         "general": "Général",
         "mmj": "MORE MORE JUMP!",
@@ -241,6 +299,8 @@
     "settings": {
         "header": "Paramètres",
         "language": "Langue",
+        "starting-box-type": "Type de boîte au démarrage",
+        "starting-box-type-description": "Ceci prendra effet après avoir effacé le canevas.",
         "auto-save": "Sauvegarde auto",
         "auto-save-description": "Votre travail est sauvegardé automatiquement toutes les 3 minutes. En cas de problème, vous pouvez télécharger la dernière sauvegarde au format JSON.",
         "auto-save-button": "Récupérer la dernière sauvegarde",
@@ -249,15 +309,28 @@
         "guidelines": "Afficher les règles",
         "experimental": "Afficher l’expérimental",
         "expand": "Développer toutes les options de menu",
+        "custom-default-scene": {
+            "header": "Scène par défaut personnalisée",
+            "description": "Modifiez la scène par défaut au démarrage de SEKAI Stories.",
+            "note": "Une scène par défaut personnalisée nécessite un arrière-plan et un sprite pour fonctionner. L’option de canevas vide ne prendra pas effet.",
+            "images": "Images",
+            "upload-sprite": "Uploader un sprite",
+            "upload-background": "Uploader un arrière-plan",
+            "upload-sprite-info": "Pour vous assurer que l’image s’adapte au canevas, veuillez utiliser une image d’au moins 1080 pixels de hauteur.",
+            "prompt": "Ceci prendra effet après avoir effacé le canevas.",
+            "warning": "Aucun arrière-plan ou sprite n’est défini pour la scène par défaut personnalisée."
+        },
         "tutorial": "Tutoriel",
         "show-tutorial": "Afficher encore une fois",
         "mental-health-window": "Afficher l'avertissement sur la santé mentale",
         "save-dialog": "Afficher la boîte de sauvegarde",
-        "blank-canvas": "Commencer avec un canevas vide"
+        "blank-canvas": "Commencer avec un canevas vide",
+        "announcement": "Afficher l’annonce"
     },
     "import-export": {
         "header": "Importer/Exporter",
-        "description": "Les arrière-plans et sprites personnalisés ne sont pas inclus dans ce fichier JSON."
+        "description": "Les arrière-plans et sprites personnalisés ne sont pas inclus dans ce fichier JSON.",
+        "import-prompt": "Vous avez des modifications non enregistrées dans votre histoire. Voulez-vous continuer ?"
     },
     "save": {
         "header": "Sauvegarde",
@@ -276,7 +349,27 @@
         "default-scene-fail": "Une erreur est survenue lors du chargement de la scène par défaut.\nVeuillez utiliser le bouton effacer, actualiser votre navigateur, ou vider vos cookies.\nSi le problème persiste, veuillez signaler ce bug sur GitHub.",
         "name-tag-inputs-limit": "La limite est de 2 à 6 entrées pour un surnom.",
         "background-bookmark": "Vous ne pouvez pas ajouter de favori pour un arrière-plan personnalisé.",
-        "hide-everything-warning": "L’option « Masquer modèles et dialogues » dans le menu Texte de scène est activée.\nVeuillez la désactiver dans le menu Texte."
+        "hide-everything-warning": "L’option « Masquer modèles et dialogues » dans le menu Texte de scène est activée.\nVeuillez la désactiver dans le menu Texte.",
+        "low-opacity-visible": "L’opacité du modèle est presque nulle.\nJuste pour vous prévenir～",
+        "character-name-empty": "Le nom du personnage ne peut pas être vide.",
+        "character-name-invalid": "Ce nom de personnage n’est pas autorisé. Veuillez en choisir un autre.",
+        "character-name-exists": "Ce nom de personnage existe déjà.",
+        "sprite-name-empty": "Le nom du sprite ne peut pas être vide.",
+        "sprite-name-invalid": "Ce nom de sprite n’est pas autorisé. Veuillez en choisir un autre.",
+        "sprite-name-exists": "Ce nom de sprite existe déjà.",
+        "nonexistent-character": "Ce personnage n’existe pas.",
+        "nonexistent-sprite": "Ce sprite n’existe pas."
+    },
+    "error-boundary": {
+        "unexpected": "Une erreur inattendue est survenue",
+        "inconvenience": "Nous sommes vraiment désolés pour la gêne occasionnée.",
+        "clear-cookies": "Veuillez vider les cookies, actualiser la page et réessayer.",
+        "report-issue": "Si le problème persiste, veuillez signaler ce problème sur GitHub.",
+        "automatic-save": "Votre travail est automatiquement sauvegardé.",
+        "save-data": "Sauvegardez-le dès que possible.",
+        "save-data-button": "Sauvegarder les données",
+        "report-issue-button": "Signaler le problème",
+        "copied-to-clipboard": "La trace d’erreur a été copiée. Veuillez la coller lors de votre signalement."
     },
     "mental-health": {
         "button": "Trouver de l’aide",
@@ -296,6 +389,10 @@
             "paragraph-2": "Vous pouvez aussi rouvrir ce tutoriel à tout moment dans Paramètres.",
             "confirm-first-time": "C’est ma première fois ici"
         },
+        "video": {
+            "header": "Vous pouvez regarder le tutoriel complet sur YouTube !",
+            "youtube": "Ouvrir YouTube"
+        },
         "menu-navigation": {
             "header": "Ces boutons permettent de naviguer entre les menus !"
         },
@@ -308,6 +405,14 @@
                     "header": "Lieu partagé",
                     "paragraph": "Vous pouvez aussi afficher deux lieux dans un seul arrière-plan."
                 }
+            },
+            "lighting": {
+                "header": "Éclairage",
+                "paragraph": "Modifie la teinte du premier plan en fonction de votre arrière-plan."
+            },
+            "filters": {
+                "header": "Filtres",
+                "paragraph": "Ajoute des filtres à l’ensemble du canevas."
             }
         },
         "text-menu": {
@@ -327,6 +432,10 @@
             "scene-text": {
                 "header": "Texte de scène",
                 "paragraph": "L’heure et le lieu de la scène, généralement affichés au début des histoires PJSK."
+            },
+            "choices-text": {
+                "header": "Texte des choix",
+                "paragraph": "Deux boutons de choix modifiables, généralement visibles lors des conversations avec la Miku originale."
             }
         },
         "model-menu": {
