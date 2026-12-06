@@ -18,8 +18,8 @@
     "background": {
         "header": "Arrière-plan",
         "select": {
-            "header": "Selectionner",
-            "button": "Selectionner",
+            "header": "Sélectionner",
+            "button": "Sélectionner",
             "split-location": "Lieu partagé",
             "upload": "Uploader",
             "upload-info": "Pour vous assurer que l'image s'affiche correctement et ne soit pas déformée ou coupée, veuillez utiliser une image au format 16:9."
@@ -227,9 +227,9 @@
     },
     "support": {
         "header": "Support",
-        "report-header": "Bug trouvée ?",
-        "report-details": "Si vous trouvez n'importe bugs ou glitches, merci de les signaler sur notre depôt GitHub.",
-        "report-button": "Signalez un problème.",
+        "report-header": "Bug trouvé ?",
+        "report-details": "Si vous rencontrez des bugs ou des glitches, merci de les signaler sur notre dépôt GitHub.",
+        "report-button": "Signaler un problème",
         "details": "Si vous aimez utiliser SEKAI Stories, vous pouvez me soutenir de l’une des façons suivantes :",
         "ko-fi-details": "Les dons sont facultatifs ! Je publierai aussi les mises à jour du site là-bas.",
         "github-details": "Ce projet est totalement open-source ! Vous pouvez signaler des problèmes ou contribuer via une pull request !",
@@ -373,7 +373,7 @@
     },
     "mental-health": {
         "button": "Trouver de l’aide",
-        "details": "Ce que vous ressentez est important et vous n'êtes pas seul. Si vous traversez un moment difficile, vous pouvez cliquer sur le bouton ci-dessous pour trouvez des ressources et des personnes qui sont là pour vous aider.",
+        "details": "Ce que vous ressentez est important et vous n'êtes pas seul. Si vous traversez un moment difficile, vous pouvez cliquer sur le bouton ci-dessous pour trouver des ressources et des personnes qui sont là pour vous aider.",
         "header": "C'est normal de demander de l'aide",
         "settings-details": "Vous pouvez désactiver ce message dans les paramètres."
     },
@@ -400,7 +400,7 @@
             "header": "Menu Arrière-plan",
             "select-upload": {
                 "header": "Sélectionner et uploader",
-                "paragraph": "Sélectionnez des arrière-plans de Project SEKAI ou uploader le vôtre.",
+                "paragraph": "Sélectionnez des arrière-plans de Project SEKAI ou uploadez le vôtre.",
                 "split": {
                     "header": "Lieu partagé",
                     "paragraph": "Vous pouvez aussi afficher deux lieux dans un seul arrière-plan."
@@ -449,7 +449,7 @@
                 },
                 "upload-sprite": {
                     "header": "Uploader un sprite PNG",
-                    "paragraph": "Uploader votre propre sprite PNG."
+                    "paragraph": "Uploadez votre propre sprite PNG."
                 },
                 "hide-layer": {
                     "header": "Visibilité",
