@@ -8,7 +8,7 @@
         "cancel": "Annuler",
         "next": "Suivant",
         "input": "Entrée",
-        "adjust": "Ajustez",
+        "adjust": "Ajuster",
         "enter-value": "Entrez une valeur.",
         "visible": "Visible",
         "import": "Importer",
@@ -129,7 +129,7 @@
                 "roleplay-sprites": "Sprites de roleplay",
                 "roleplay-sprites-description": "Choisissez parmi vos sprites de roleplay.",
                 "upload-image": "Uploader une image",
-                "upload-image-description": "Uploader une image de sprite personnalisée."
+                "upload-image-description": "Uploader votre propre image."
             },
             "delete-model-warn": "C’est le seul calque et il ne peut pas être supprimé."
         },
@@ -151,7 +151,7 @@
         },
         "costume": {
             "header": "Costume",
-            "live2d-issue": "Ce costume peut manquer de certaines parties.",
+            "live2d-issue": "Il se peut qu’il manque certaines parties à ce costume.",
             "live2d-issue-github": "Voir le problème ici.",
             "virtual": "Effet virtuel"
         },
@@ -302,7 +302,7 @@
         "starting-box-type": "Type de boîte au démarrage",
         "starting-box-type-description": "Ceci prendra effet après avoir effacé le canevas.",
         "auto-save": "Sauvegarde auto",
-        "auto-save-description": "Votre travail est sauvegardé automatiquement toutes les 3 minutes. En cas de problème, vous pouvez télécharger la dernière sauvegarde au format JSON.",
+        "auto-save-description": "Votre travail est sauvegardé automatiquement toutes les 3 minutes. En cas de problème, vous pouvez télécharger la dernière sauvegarde au format SEKAISCENE.",
         "auto-save-button": "Récupérer la dernière sauvegarde",
         "toggles": "Options",
         "audio": "Activer l’audio",
@@ -329,7 +329,7 @@
     },
     "import-export": {
         "header": "Importer/Exporter",
-        "description": "Les arrière-plans et sprites personnalisés ne sont pas inclus dans ce fichier JSON.",
+        "description": "Les arrière-plans et sprites personnalisés ne sont pas inclus dans ce fichier SEKAISCENE.",
         "import-prompt": "Vous avez des modifications non enregistrées dans votre histoire. Voulez-vous continuer ?"
     },
     "save": {
@@ -344,7 +344,7 @@
         "import-scene-fail": "Le canevas a été réinitialisé.",
         "invalid-json": "Format JSON invalide",
         "no-autosave": "Aucune donnée de sauvegarde automatique trouvée.",
-        "no-valid-models": "Ajoutez un nouveau modèle Live2D sur ce personnage en premier.",
+        "no-valid-models": "Ajoutez d’abord un nouveau modèle de personnage Live2D",
         "not-an-image": "Ceci n’est pas une image.",
         "default-scene-fail": "Une erreur est survenue lors du chargement de la scène par défaut.\nVeuillez utiliser le bouton effacer, actualiser votre navigateur, ou vider vos cookies.\nSi le problème persiste, veuillez signaler ce bug sur GitHub.",
         "name-tag-inputs-limit": "La limite est de 2 à 6 entrées pour un surnom.",
@@ -445,7 +445,7 @@
                 "paragraph": "Tous les modèles affichés dans votre travail sont listés ici. Vous pouvez les sélectionner et les ajuster.",
                 "add-model": {
                     "header": "Ajouter un modèle",
-                    "paragraph": "Vous pouvez ajouter un nouveau personnage Live2D."
+                    "paragraph": "Vous pouvez ajouter un nouveau personnage Live2D et uploader votre propre image."
                 },
                 "upload-sprite": {
                     "header": "Uploader un sprite PNG",
@@ -453,7 +453,7 @@
                 },
                 "hide-layer": {
                     "header": "Visibilité",
-                    "paragraph": "Basculez la visibilité du calque."
+                    "paragraph": "Active ou désactive la visibilité du calque."
                 },
                 "remove-layer": {
                     "header": "Supprimer un calque",
