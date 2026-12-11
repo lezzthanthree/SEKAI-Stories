@@ -22,6 +22,8 @@ APP_CREDENTIAL = os.getenv("auth_credential")
 ASSETSTUDIO_URL = "https://github.com/RazTools/Studio/releases/download/v1.36.00/net8.0-e1d7f5301aa015a3386e245312205969f763c9ae.zip"
 APP_HASH_URL = "https://raw.githubusercontent.com/YangTheParrot/sekai-apphash/refs/heads/master/jp/apphash.json"
 SSSEKAI_URL = "https://github.com/lezzthanthree/sssekai"
+SSSEKAI_LEGACY_COMMIT_HASH = "523a3659ea6641a6aa9c5f940341ad458391344c"
+SSSEKAI_LEGACY = False
 UNITY_VERSION = "2022.3.21f1"
 DB_PATH = Path.home() / ".sssekai/abcache.db"
 BACKGROUND_REGEX = r"bg_[a-is][0-9]{6}$"
@@ -136,7 +138,9 @@ def append_filename(filename, prefix):
 
 
 def ensure_sssekai():
-    run(f"pip install -U git+{SSSEKAI_URL}")
+    run(
+        f"pip install -U git+{SSSEKAI_URL}{f'@{SSSEKAI_LEGACY_COMMIT_HASH}' if SSSEKAI_LEGACY else ''}"
+    )
 
 
 def download_assetstudio():
@@ -169,7 +173,7 @@ def get_app_hash():
 
 def prepare_abcache():
     run(
-        f'sssekai abcache --db "{DB_PATH}" --app-region {app["region"]} --app-version {app["version"]} --app-appHash {app["hash"]} --app-abVersion {app["ab_version"]} --app-platform {app["platform"]} {f"--auth-credential {APP_CREDENTIAL}" if APP_CREDENTIAL else ""}'
+        f'sssekai abcache --db "{DB_PATH}" --app-region {app["region"]} --app-version {app["version"]} --app-appHash {app["hash"]} --app-abVersion {app["ab_version"]} --app-platform {app["platform"]} {f"--auth-credential {APP_CREDENTIAL}" if APP_CREDENTIAL and not SSSEKAI_LEGACY else ""}'
     )
 
 
