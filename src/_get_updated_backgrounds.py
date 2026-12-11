@@ -10,6 +10,13 @@ from pathlib import Path
 
 import requests
 
+# Environment Variables
+from dotenv import load_dotenv
+
+load_dotenv()
+
+APP_CREDENTIAL = os.getenv("auth_credential")
+
 # Constants
 
 ASSETSTUDIO_URL = "https://github.com/RazTools/Studio/releases/download/v1.36.00/net8.0-e1d7f5301aa015a3386e245312205969f763c9ae.zip"
@@ -162,7 +169,7 @@ def get_app_hash():
 
 def prepare_abcache():
     run(
-        f'sssekai abcache --db "{DB_PATH}" --app-region {app["region"]} --app-version {app["version"]} --app-appHash {app["hash"]} --app-abVersion {app["ab_version"]} --app-platform {app["platform"]}'
+        f'sssekai abcache --db "{DB_PATH}" --app-region {app["region"]} --app-version {app["version"]} --app-appHash {app["hash"]} --app-abVersion {app["ab_version"]} --app-platform {app["platform"]} {f"--auth-credential {APP_CREDENTIAL}" if APP_CREDENTIAL else ""}'
     )
 
 

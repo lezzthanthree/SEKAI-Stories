@@ -1661,6 +1661,12 @@
             "modelFile": "v2_12_touya_clothes_t06.model3.json"
         },
         {
+            "modelName": "v2_12_touya_clothes_t08_night",
+            "modelBase": "v2_12touya_casual_night",
+            "modelPath": "v2/main/12_touya/v2_12touya_casual_night",
+            "modelFile": "v2_12_touya_clothes_t08_night.model3.json"
+        },
+        {
             "modelName": "v2_12_touya_clothes_zoom_t03",
             "modelBase": "v2_12touya_casual_zoom",
             "modelPath": "v2/main/12_touya/v2_12touya_casual_zoom",
@@ -1727,6 +1733,12 @@
             "modelBase": "13tsukasa_cloth001",
             "modelPath": "v1/main/13_tsukasa/13tsukasa_cloth001",
             "modelFile": "13tsukasa_cloth001_3.0_f_t02.model3.json"
+        },
+        {
+            "modelName": "13tsukasa_cloth001_3.0_f_t03",
+            "modelBase": "13tsukasa_cloth001",
+            "modelPath": "v1/main/13_tsukasa/13tsukasa_cloth001",
+            "modelFile": "13tsukasa_cloth001_3.0_f_t03.model3.json"
         },
         {
             "modelName": "13tsukasa_cloth001black_t01",
@@ -1877,6 +1889,12 @@
             "modelBase": "v2_13tsukasa_unit",
             "modelPath": "v2/main/13_tsukasa/v2_13tsukasa_unit",
             "modelFile": "v2_13_tsukasa_unit_t09.model3.json"
+        },
+        {
+            "modelName": "v2_13_tsukasa_unit_t09_balck",
+            "modelBase": "v2_13tsukasa_unit_black",
+            "modelPath": "v2/main/13_tsukasa/v2_13tsukasa_unit_black",
+            "modelFile": "v2_13_tsukasa_unit_t09_balck.model3.json"
         }
     ],
     "emu": [
@@ -1965,6 +1983,12 @@
             "modelFile": "v2_14_emu_casual_t10.model3.json"
         },
         {
+            "modelName": "v2_14_emu_casual_t11",
+            "modelBase": "v2_14emu_casual",
+            "modelPath": "v2/main/14_emu/v2_14emu_casual",
+            "modelFile": "v2_14_emu_casual_t11.model3.json"
+        },
+        {
             "modelName": "v2_14_emu_casual_t07_black",
             "modelBase": "v2_14emu_casual_black",
             "modelPath": "v2/main/14_emu/v2_14emu_casual_black",
@@ -1989,6 +2013,12 @@
             "modelFile": "v2_14emu_school_t03.model3.json"
         },
         {
+            "modelName": "v2_14emu_school_t04",
+            "modelBase": "v2_14emu_school01",
+            "modelPath": "v2/main/14_emu/v2_14emu_school01",
+            "modelFile": "v2_14emu_school_t04.model3.json"
+        },
+        {
             "modelName": "v2_14emu_unit2_t05",
             "modelBase": "v2_14emu_unit",
             "modelPath": "v2/main/14_emu/v2_14emu_unit",
@@ -2011,6 +2041,12 @@
             "modelBase": "v2_14emu_unit",
             "modelPath": "v2/main/14_emu/v2_14emu_unit",
             "modelFile": "v2_14emu_unit2_t08.model3.json"
+        },
+        {
+            "modelName": "v2_14emu_unit2_t09",
+            "modelBase": "v2_14emu_unit",
+            "modelPath": "v2/main/14_emu/v2_14emu_unit",
+            "modelFile": "v2_14emu_unit2_t09.model3.json"
         },
         {
             "modelName": "v2_14emu_unit2_t05_black",
@@ -2111,6 +2147,12 @@
             "modelFile": "v2_15_nene_clothes_t08.model3.json"
         },
         {
+            "modelName": "v2_15_nene_clothes_t09",
+            "modelBase": "v2_15nene_casual",
+            "modelPath": "v2/main/15_nene/v2_15nene_casual",
+            "modelFile": "v2_15_nene_clothes_t09.model3.json"
+        },
+        {
             "modelName": "v2_15_nene_clothes_t05_black",
             "modelBase": "v2_15nene_casual_black",
             "modelPath": "v2/main/15_nene/v2_15nene_casual_black",
@@ -2147,6 +2189,12 @@
             "modelFile": "v2_15nene_unit2_t07.model3.json"
         },
         {
+            "modelName": "v2_15nene_unit2_t08",
+            "modelBase": "v2_15nene_unit",
+            "modelPath": "v2/main/15_nene/v2_15nene_unit",
+            "modelFile": "v2_15nene_unit2_t08.model3.json"
+        },
+        {
             "modelName": "v2_15nene_unit2_black_t04",
             "modelBase": "v2_15nene_unit_black",
             "modelPath": "v2/main/15_nene/v2_15nene_unit_black",
@@ -2171,6 +2219,12 @@
             "modelBase": "16rui_cloth001",
             "modelPath": "v1/main/16_rui/16rui_cloth001",
             "modelFile": "16rui_a_cloth001_3.0_f_t04.model3.json"
+        },
+        {
+            "modelName": "16rui_a_cloth001_3.0_f_t05",
+            "modelBase": "16rui_cloth001",
+            "modelPath": "v1/main/16_rui/16rui_cloth001",
+            "modelFile": "16rui_a_cloth001_3.0_f_t05.model3.json"
         },
         {
             "modelName": "16rui_tshirt_t03",
@@ -2245,6 +2299,12 @@
             "modelFile": "v2_16rui_casual_t04.model3.json"
         },
         {
+            "modelName": "v2_16rui_casual_t06",
+            "modelBase": "v2_16rui_casual",
+            "modelPath": "v2/main/16_rui/v2_16rui_casual",
+            "modelFile": "v2_16rui_casual_t06.model3.json"
+        },
+        {
             "modelName": "v2_16rui_culture_t04",
             "modelBase": "v2_16rui_culture",
             "modelPath": "v2/main/16_rui/v2_16rui_culture",
@@ -2263,6 +2323,12 @@
             "modelFile": "v2_16rui_school_t04.model3.json"
         },
         {
+            "modelName": "v2_16rui_school_t05",
+            "modelBase": "v2_16rui_school01",
+            "modelPath": "v2/main/16_rui/v2_16rui_school01",
+            "modelFile": "v2_16rui_school_t05.model3.json"
+        },
+        {
             "modelName": "v2_16rui_sports_t01",
             "modelBase": "v2_16rui_sports",
             "modelPath": "v2/main/16_rui/v2_16rui_sports",
@@ -2273,6 +2339,12 @@
             "modelBase": "v2_16rui_unit",
             "modelPath": "v2/main/16_rui/v2_16rui_unit",
             "modelFile": "16rui_unit2.model3.json"
+        },
+        {
+            "modelName": "16rui_unit2_t03",
+            "modelBase": "v2_16rui_unit",
+            "modelPath": "v2/main/16_rui/v2_16rui_unit",
+            "modelFile": "16rui_unit2_t03.model3.json"
         },
         {
             "modelName": "16rui_unit2_black_t02",
@@ -4521,6 +4593,12 @@
             "modelBase": "sub_rivaltwins_cedric",
             "modelPath": "v1/sub/sub_rivaltwins_cedric",
             "modelFile": "sub_rivaltwins_cedric_t09.model3.json"
+        },
+        {
+            "modelName": "sub_rivaltwins_cedric_t10",
+            "modelBase": "sub_rivaltwins_cedric",
+            "modelPath": "v1/sub/sub_rivaltwins_cedric",
+            "modelFile": "sub_rivaltwins_cedric_t10.model3.json"
         },
         {
             "modelName": "sub_rivaltwins_cedric02_t01",
