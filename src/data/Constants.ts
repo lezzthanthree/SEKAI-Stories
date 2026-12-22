@@ -31,6 +31,10 @@ export const characterEasterEggs: Record<string, string> = {
         "Even if I'm put in check, it's just my nature not to give up!\nBecause... Because, because because because because!\nUntil the game's over, you'll never know what might happen!",
     monokuma: "Let's give it everything we've got! It's PUNISHMENT TIME!",
     himiko: "Nyeh?",
+    shinichi:
+        "Life is like a staircase. You just gotta keep climbing.\nOtherwise, if you start to overthink it, you'll have trouble taking the next step.\nThere are no branching paths. No point in regretting the actions you take.\nThey say life is a series of choices, but that's nonsense cooked up by the old and bitter.\nYesterday leads to today, and today leads to tomorrow. One step at a time.\nWhat lies ahead?\nYou won't know until you get there.",
+    aoi: "boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop boop",
+    miyuki: "Happy birthday to you!\n*hits your head with a bat*",
 };
 
 export const contributors: { img: string; link: string }[] = [

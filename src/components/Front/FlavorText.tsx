@@ -80,6 +80,7 @@ const randomText = {
         "Bonds of people is the true power.",
         "11037",
         "Mukuro Ikusaba. The sixteenth student, lying hidden somewhere in this school. The one they call the Ultimate Despair. Watch out for her.",
+        "Life is like a staircase. You just gotta keep climbing. Otherwise, if you start to overthink it, you'll have trouble taking the next step.",
         "Ma, look! It's that blue twin-tailed hair from Fortn〇te!",
         "Ma, look! It's that fatass red drilled-twin-tailed hair from Fortn〇te!",
         "It's pronounced 'DEKO-NINA'.",
@@ -225,7 +226,7 @@ const FlavorText: React.FC = () => {
 export default FlavorText;
 
 /* 
-    LAST UPDATE: 11/20/2026
+    LAST UPDATE: 12/23/2026
     Will not list the obvious PJSK references.
     Placed here for people who needs explaination when translating.
 
@@ -305,6 +306,8 @@ export default FlavorText;
     "11037"
     "Mukuro Ikusaba. The sixteenth student, lying hidden somewhere in this school. The one they call the Ultimate Despair. Watch out for her."
         -> Danganronpa References
+    "Life is like a staircase. You just gotta keep climbing. Otherwise, if you start to overthink it, you'll have trouble taking the next step."
+        -> Totono Reference
     '"Smilie, how many more Lo〇e Li〇e! VA jokes are you going to make!?"'
         -> Smilie is lezzthanthree's other name.
         -> Lo〇e Li〇e! = Love Live!
